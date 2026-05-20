@@ -1,0 +1,7 @@
+datasets==3.6.0
+scikit-learn
+transformers
+torch
+numpy
+pandas
+manim
